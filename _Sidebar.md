@@ -7,6 +7,7 @@
   - [[Dump-Patch-Flash]]
   - [[No-Flash-Alternatives]]
   - [[Logs-Guide]]
+  - [[Photo-Geotagging]]
   - [[Troubleshooting]]
   - [[Platform-Setup]]
   - [[FAQ]]

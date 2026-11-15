@@ -55,6 +55,7 @@ MTK MT3318 の BootROM / Download Agent プロトコルを Python で再実装�
 | [[Feature-Matrix]] | 2026年に使える機能・使えない機能（Bluetooth・ezTour・容量） |
 | [[Firmware-V112-vs-V113]] | 記録できるポイント数が違う理由と実測値 |
 | [[Logs-Guide]] | 吸い出したログの解析・変換・容量計算 |
+| [[Photo-Geotagging]] | ログを吸い出して写真に位置情報を付ける |
 | [[No-Flash-Alternatives]] | 書き換えずに日付を直す 2 つの方法 |
 | [[Troubleshooting]] | 症状別の対処（ポートが無い／同期しない／失敗した） |
 | [[Platform-Setup]] | Windows / Linux / macOS の準備とドライバ |
