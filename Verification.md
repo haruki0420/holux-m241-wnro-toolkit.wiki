@@ -46,7 +46,7 @@ python tools/re/analyze_firmware.py --diff vendor/*_V1.12_*.bin vendor/*_V1.13_*
 `m241.protocol.simulator` は MT3318 の BootROM と DA のハンドシェイクを
 実装しています。モックではなく、**実際の `MtkBootRom` / `DownloadAgent` の
 コード経路** を通します。エコー検証、XOR16 チェックサム、16bit バイトスワップ、
-20 バイトの DA 情報レポート、`0xD3`/`0xD5`/`CONT` のパケットプロトコルまで含みます。
+20 バイトの DA 情報レポート、`0xD3（応答は ACK + ステータスの2バイト。実機で確認済み）`/`0xD5`/`CONT` のパケットプロトコルまで含みます。
 
 ```bash
 m241 selftest

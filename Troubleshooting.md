@@ -128,11 +128,11 @@ m241 dump auto --assume-brom -o backup/stock.bin
 **`--base-addr` が違う**可能性が高いです。
 
 ```bash
-m241 dump auto --base-addr 0x20000000 -o backup/stock.bin   # 既定
+m241 dump auto -o backup/stock.bin   # 既定のベースは 0x00200000
 m241 dump auto --base-addr 0x0 -o backup/stock.bin          # リニアビュー
 ```
 
-### `read32 checksum mismatch`
+### `read32` が途中で切れる / タイムアウトする
 
 チップがまだ処理中でした。`dump` は自動リトライしますが、
 続く場合は読み取りサイズを下げるか `--no-swap` を試してください。

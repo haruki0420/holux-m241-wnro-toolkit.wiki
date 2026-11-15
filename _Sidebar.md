@@ -12,6 +12,7 @@
   - [[FAQ]]
 - **理解する**
   - [[WNRO-Explained]]
+  - [[Feature-Matrix]]
   - [[Firmware-V112-vs-V113]]
   - [[Firmware-Offsets]]
 - **開発**
